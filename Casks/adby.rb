@@ -1,6 +1,6 @@
 cask "adby" do
   version "0.1.0"
-  sha256 :no_check
+  sha256 "43062ce021787732ff0d16b8ac337e8bba89c59446bee1c739364ec93365b8cc"
 
   url "https://github.com/caikaidev/Adby/releases/download/v#{version}/Adby-macos.zip"
   name "Adby"
